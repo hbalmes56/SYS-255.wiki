@@ -11,3 +11,7 @@ Be sure to save and close the file
 Enter the command sudo systemctl restart network
 
 use the ifconfig command to see your updated IP address.
+
+Sources: 
+https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-centos-7/ 
+https://www.cyberciti.biz/faq/howto-setting-rhel7-centos-7-static-ip-configuration/
