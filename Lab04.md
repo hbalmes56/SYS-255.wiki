@@ -1,0 +1,5 @@
+DHCP Lab:
+
+- This lab was very easy.... up until I couldnt log in as my -adm account on my windows machine. This took me FOREVER. I finally consulted with a friend and he had the same issue, our names were just too long! I changed my name in the ad01 machine to hadley.balmes-adm instead of hadley-rae.balmes-adm (becasue the -adm was cut off and just displayed -ad.) This worked! I was so thrilled because I was at this problem for over an hour. After that all of my issues seemed to go away! Up until I had to set a lease time. I know how to do it, and how to execute the commands, but unfortunately it just wont work out. I have tried, once again for a very long period of time, to try and get this to work, but to no prevail. 
+
+- Hopefully I can figure out what is wrong with my RUN prompt and why it wont run the command I am trying to run. Other than that I was able to complete the lab just fine. 
