@@ -1,0 +1,2 @@
+- In all honesty, I found the command to join the domain quite understandable, and quite frankly, I thought of it like a minecraft realm. You need the server address to join a realm, which in this case is the domain admin and the domain. After you type all of this in the realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local, it worked like a charm. 
+- Listing the realm was also easy to decipher as it had the name of the realm, the domain name, and other information that is a little too far out of my league to really know exactly what it is. 
