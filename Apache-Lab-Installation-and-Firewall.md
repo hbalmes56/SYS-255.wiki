@@ -1,0 +1,2 @@
+- The installation was incredibly similar to other installations we had used in the past, so I found it straight forward. Installing apache allows us to use the http and https directories and ports, so it is very useful. I found a helpful website to guide me through it all. https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
+- after following the guide I had no issues at all.
